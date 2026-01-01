@@ -1,0 +1,17 @@
+{
+  "github_url": "https://github.com/Traia-IO/tesy-56-mcp-server",
+  "mcp_server": {
+    "name": "tesy-56-mcp",
+    "description": "Uih uih uhoui houiho",
+    "server_type": "streamable-http",
+    "requires_api_key": false,
+"capabilities": [
+      "example_tool"
+    ]
+  },
+  "deployment_method": "cloud_run",
+  "gcp_project_id": "traia-mcp-servers",
+  "gcp_region": "us-central1",
+  "tags": ["tesy 56", "api", "mcp"],
+  "ref": "main"
+} 
